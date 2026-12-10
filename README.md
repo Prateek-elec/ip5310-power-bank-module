@@ -92,11 +92,30 @@ The design is complete and the board has not been manufactured yet. Planned for 
 - An on-board **USB-C connector**. This revision takes 5 V on pads; the IP5310's VBUS and CC pins are left unused.
 - Charge current set with a resistor on **RSET** (left at the default).
 
-## Related
+## More projects
 
-- [**USB-C LiPo charger**](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb): a simpler TP4056 + DW01A charger board.
-- [**ESP32-C3 dev board**](https://github.com/Prateek-elec/esp-devboard-prateek): the kind of board this module is made to power.
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/usb-c-lipo-charger-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/usb-c-lipo-charger-pcb/main/docs/banner.png" alt="USB-C LiPo charger"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/usb-c-lipo-charger-pcb">USB-C LiPo charger</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/esp-devboard-prateek"><img src="https://raw.githubusercontent.com/Prateek-elec/esp-devboard-prateek/main/docs/banner.png" alt="ESP32-C3 dev board"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/esp-devboard-prateek">ESP32-C3 dev board</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/pcbly-toolkit"><img src="https://raw.githubusercontent.com/Prateek-elec/pcbly-toolkit/main/docs/banner.png" alt="PCBly PCB calculator"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/pcbly-toolkit">PCBly PCB calculator</a></b></sub></td>
+</tr>
+</table>
 
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+### Found this useful?
+
+**Drop a ⭐ so more builders find it, and share it with someone who'd build one.**
+
+[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=IP5310%20power%20bank%2C%20open%20source%20on%20GitHub&url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fip5310-power-bank-module)
+[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fip5310-power-bank-module)
+[![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+</div>
