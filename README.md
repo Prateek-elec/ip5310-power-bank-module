@@ -92,6 +92,25 @@ The design is complete and the board has not been manufactured yet. Planned for 
 - An on-board **USB-C connector**. This revision takes 5 V on pads; the IP5310's VBUS and CC pins are left unused.
 - Charge current set with a resistor on **RSET** (left at the default).
 
+## Applications
+
+- Power bank or UPS module for small devices
+- Battery + 5 V + 3.3 V supply for portable IoT products
+- Reference for IP5310 power path layout
+
+## FAQ
+
+<details><summary><b>What does the IP5310 do?</b></summary>
+
+It charges a single Li-ion cell and boosts it to 5 V with a fuel-gauge LED driver, all in one chip.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **IP5310 power bank PCB** · **1S power bank module** · **Li-ion 5V boost board** · **TPS631000 buck-boost** · **battery module EasyEDA**.
+
+
 ## More projects
 
 <table>
